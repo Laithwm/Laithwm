@@ -34,7 +34,7 @@ My work blends **analytics, visualization, and narrative design** — because da
 ## 📂 Featured Projects  
 
 📊 **[Customer Churn Prediction](https://github.com/Laithwm/Customer-Churn-Prediction)**  
-Built a complete machine learning pipeline to predict telecom customer churn, including extensive data cleaning, feature engineering, and model comparison (Logistic Regression, Decision Tree, Random Forest). Achieved **~86% accuracy** and identified key churn drivers such as contract type and payment method.  
+Built a complete machine learning pipeline to predict telecom customer churn, including extensive data cleaning, feature engineering, and model comparison (Logistic Regression, Decision Tree, Random Forest, XGBoost). Achieved **~81% accuracy** with XGBoost and identified key churn drivers such as contract type and payment method.  
 → `Python` · `Scikit-learn` · `Pandas` · `Seaborn` · `EDA` · `Classification`  
 
 🚦 **[Dublin Traffic Volume Prediction](https://github.com/Laithwm/Dublin-Traffic-ML)**  
@@ -42,7 +42,7 @@ Applied regression models on **Smart Dublin SCATS** data (500k+ rows) to predict
 → `Python` · `Scikit-learn` · `Feature Engineering` · `Regression` · `Smart City Data`  
 
 📈 **[AAPL Stock Price Forecasting](https://github.com/Laithwm/AAPL-Stock-Price-Forecasting)**  
-Forecasted Apple’s closing stock prices using **ARIMA, SARIMA, and LSTM** models. Compared statistical vs deep learning approaches on real-world financial data, where **LSTM reduced RMSE by 2.5×** compared to ARIMA.  
+Forecasted Apple’s closing stock prices using **ARIMA, SARIMA, and LSTM** models. Tested statistical and deep learning approaches on real-world financial data: ARIMA for a long-range forecast and LSTM for next-day prediction.  
 → `Python` · `TensorFlow/Keras` · `Statsmodels` · `Time Series Forecasting` · `Deep Learning`
 
 ---
